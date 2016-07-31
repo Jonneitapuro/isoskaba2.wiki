@@ -9,6 +9,9 @@ Sähköinen ISOpistejärjestelmä AYY:n ISOille
 1. Asenna riippuvuudet käyttämällä `./envinstall.sh`
 2. Aja Djangon migraatiot `python manage.py migrate`
 3. Käynnistä lokaali deviserveri (localhost:8000) `python manage.py runserver`
+4. Muista käyttää virtualenviä aina koodatessa:
+  * Virtualenv menee päälle komennolla `source .env/bin/activate`
+  * Virtualenvin saa pois päältä komennolla `deactivate`
 
 ## Projektinhallintatyökalut ja menetelmät
 
