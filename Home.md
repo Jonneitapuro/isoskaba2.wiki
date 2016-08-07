@@ -33,7 +33,7 @@ Sähköinen ISOpistejärjestelmä AYY:n ISOille
   * Complete, pull request hyväksytty eli taskissa tehdyt asiat ovat lisätty Gitin master branchiin
   
 - **Gitissä** tehdään taskille sen alussa uusi branch. Gitin commitit tehdään imperatiivimuodossa, esim. "add tests for new attendance" tai "refactor URL scheme". Huomaa, että commit-messaget ja koodi kirjoitetaan aina englanniksi! Pikaohjeet Gitin käytöstä:
-  * Otetaan uusin master branch: `git pull`, `git checkout master` (2 erillistä komentoa)
+  * Otetaan uusin master branch: `git pull --rebase`, `git checkout master` (2 erillistä komentoa)
   * Uusi branch: `git checkout -b *branch_name*`
   * Tiedosto valmiina committia varten: `git add *file_name*`
   * Commitataan tiedosto: `git commit -m "*kuvaus commitista*"`
